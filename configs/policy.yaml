@@ -1,0 +1,5 @@
+rules:
+  inactivity_days: 30
+  notify_before_reclaim: true
+  notification_channel: "teams"
+  approval_required: false
